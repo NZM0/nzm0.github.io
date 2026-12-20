@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; --ink: #151112; --panel: #21191b; --gold: #c9ae84; --paper: #f2e9dc; --line: #66534a; }
+body { margin: 0; background: var(--ink); color: var(--paper); font: 16px/1.8 system-ui, -apple-system, sans-serif; }
+.wrap { width: min(100% - 32px, 960px); margin: 32px auto; }
+header, main { padding: clamp(20px, 5vw, 42px); background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+header { margin-bottom: 20px; }
+.brand { display: flex; gap: 22px; align-items: center; }
+.brand img { width: 96px; height: 96px; border-radius: 20px; }
+.kicker, .tagline { color: var(--gold); }
+.kicker { font-size: 12px; letter-spacing: .12em; }
+.brand h1 { margin: 0; color: var(--gold); font-size: clamp(26px, 6vw, 42px); line-height: 1.15; }
+.subtitle { font-weight: 600; margin: 8px 0 0; }
+.tagline { font-style: italic; margin: 16px 0; }
+nav { display: flex; flex-wrap: wrap; gap: 10px 20px; border-top: 1px solid var(--line); padding-top: 16px; }
+a { color: var(--gold); text-underline-offset: 3px; }
+nav a { color: var(--paper); text-decoration: none; }
+nav a[aria-current] { color: var(--gold); text-decoration: underline; }
+.lang { float: right; font-size: 14px; }
+main h2 { margin-top: 0; color: var(--gold); font-size: 26px; }
+main h3 { margin-top: 28px; color: var(--gold); font-size: 18px; }
+.draft { border-left: 2px solid var(--gold); padding-left: 12px; color: #cbbfb2; font-size: 13px; }
+footer { font-size: 13px; color: #b7aaa0; margin: 20px 0; }
+@media (max-width: 480px) { .brand img { width: 64px; height: 64px; } .brand { gap: 12px; } .lang { float: none; display: block; margin-bottom: 8px; } }
+
+.updated { font-size: 13px; color: #cbbfb2; margin-top: 32px; }
+section p { overflow-wrap: anywhere; }
